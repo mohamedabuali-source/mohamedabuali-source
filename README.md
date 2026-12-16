@@ -54,7 +54,7 @@ Hi, I'm **Abdelrhman (Abdo)**, a first-year Computer Science student at **Univer
 | 🤖 NALI 2026 AI Video | SECP1513 Assignment 1: interviews with five ICT-in-education innovators, with an AI avatar intro | [View](01-nali-ai-video/) |
 | 🎤 From Developer to CEO | SECP1513 Assignment 2: industry talk poster on Dr Hafis Izran's MyREDS system | [View](02-industry-talk-poster/) |
 | 🧠 Design Thinking: ADHD | SECP1513 group project designing a digital solution for people with ADHD (in progress) | [View](03-design-thinking-adhd/) |
-| 🖥️ PC Assemble | SECP1513 lab | Coming soon |
+| 🖥️ PC Assemble | SECP1513 lab: took a desktop PC apart and rebuilt it, recording each step | [View](04-pc-assemble/) |
 
 ---
 
