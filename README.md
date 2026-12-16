@@ -19,28 +19,24 @@
 ## 👋 About Me
 Hi, I'm **Abdelrhman (Abdo)**, a first-year Computer Science student at **Universiti Teknologi Malaysia (UTM), Johor Bahru**, specialising in **Computer Networks and Security**.
 
-- 🎓 [One sentence about why you chose CS, in your own words]
-- 🌱 Currently learning: [e.g. programming fundamentals, digital logic, discrete structures]
-- 🎯 Goal: [become a software developer/security engineer]
+- 🎓 I've liked working with computers and coding for a while now, so Computer Science was the obvious choice.
+- 🌱 Currently learning: C++ (Programming Technique I), Digital Logic and Discrete Structures, plus some Python on the side
+- 🎯 Goal: become a software developer, with cybersecurity engineering as a strong second path
 - 📌 This profile is my e-portfolio for **SECP1513: Technology and Information System**.
 
 ---
 
 ## 🛠️ Technical Skills
-> Edit these to match what you *really* use. Don't list anything you haven't touched.
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="tools"/>
+  <img src="https://skillicons.dev/icons?i=cpp,python,git,github,vscode" alt="tools"/>
 </p>
-
-<!-- Add your languages here, e.g. i=python,cpp,java,git,github,vscode,linux -->
 
 | Area | Skills |
 |---|---|
-| **Programming** | [your languages] |
-| **Tools** | Git, GitHub, [others] |
-| **Networking / Security** | [ networking basics] |
-| **Languages** | [e.g. Arabic, English] |
+| **Programming** | C++, Python (beginner) |
+| **Tools** | Git, GitHub, VS Code |
+| **Networking / Security** | Networking fundamentals (learning) |
+| **Languages** | Arabic, English |
 
 ---
 
@@ -72,8 +68,6 @@ Hi, I'm **Abdelrhman (Abdo)**, a first-year Computer Science student at **Univer
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=mohamedabuali-source&theme=tokyonight&hide_border=true" alt="Streak stats"/>
 </div>
-
---
 
 ---
 
