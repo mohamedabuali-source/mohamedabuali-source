@@ -55,6 +55,7 @@ Hi, I'm **Abdelrhman (Abdo)**, a first-year Computer Science student at **Univer
 | 🎤 From Developer to CEO | SECP1513 Assignment 2: industry talk poster on Dr Hafis Izran's MyREDS system | [View](02-industry-talk-poster/) |
 | 🧠 Design Thinking: ADHD | SECP1513 group project designing a digital solution for people with ADHD (in progress) | [View](03-design-thinking-adhd/) |
 | 🖥️ PC Assemble | SECP1513 lab: took a desktop PC apart and rebuilt it, recording each step | [View](04-pc-assemble/) |
+| 📰 Future Career for CS/IT Graduates | SECP1513 Assignment 4: two-page newsletter on Industry Talk 4.0 | [View](05-industry-talk-newsletter/) |
 
 ---
 
