@@ -10,6 +10,10 @@ Our group turned TIS Industry Talk 4.0 by Ts. Nor Faiz bin Muhammad Nor, CEO of 
 
 📄 Full newsletter: [SECP_Group2_Newsletter.pdf](SECP_Group2_Newsletter.pdf)
 
+## 💭 Reflection
+- **What I gained:** Working on this newsletter gave me a better idea of how to balance my uni work with my personal projects, and how to link the two. Doing both together can improve my chances as an IT graduate in the job market.
+- **What could be improved:** Honestly, not much. The whole process went pretty smoothly for our group. Next time I'd like to join the talk live instead of catching up from the summary.
+
 ## 👥 Team
 Jolin Hwang Ke Rou · Noor Syaza Malyana binti Nor Aziz · Muhammad Syahmi bin Solahuddin · Tan Yu Yang · Abdelrhman Mohamed Abuali Elsayed
 
